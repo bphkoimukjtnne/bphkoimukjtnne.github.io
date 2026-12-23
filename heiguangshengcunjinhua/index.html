@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑光生存进化_黑光生存进化游戏攻略_黑光生存进化开服表</title>
+<meta name="description" content="黑光生存进化是开放世界生存进化类游戏，这里提供黑光生存进化职业攻略、开服时间表、进化路线与新手养成建议。">
+<meta name="keywords" content="黑光生存进化,黑光生存进化攻略,黑光生存进化开服">
+<link rel="canonical" href="https://www.heiguang-survival.example/">
+<meta property="og:title" content="黑光生存进化_黑光生存进化游戏攻略_黑光生存进化开服表">
+<meta property="og:description" content="黑光生存进化官方专题站，汇集黑光生存进化职业解析、开服表、进化路线与玩家经验。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑光生存进化",
+  "url": "https://www.heiguang-survival.example/",
+  "description": "黑光生存进化是开放世界生存进化类游戏，提供攻略、开服表与进化路线。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑光生存进化"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#0d1220;
+  --ink-2:#182036;
+  --panel:#1c2440;
+  --line:rgba(120,145,200,.22);
+  --brand:#4c6ef5;
+  --brand-2:#8b5cf6;
+  --accent:#25d0c0;
+  --text:#e9edf8;
+  --muted:#a6b0cc;
+  --bg:#0a0f1c;
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(76,110,245,.28), transparent 60%),
+    radial-gradient(900px 500px at 5% 10%, rgba(139,92,246,.20), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92%);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);
+  background:rgba(10,15,28,.82);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;letter-spacing:.5px;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  box-shadow:0 0 18px rgba(76,110,245,.55);
+  display:grid;place-items:center;font-size:.82rem;color:#fff;
+}
+.logo span{background:linear-gradient(90deg,#fff,#9fb2ff);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .72rem;border-radius:10px;font-size:.94rem;color:var(--muted);
+  transition:color .2s,background .2s;
+  position:relative;
+}
+.nav a:hover,.nav a:focus-visible{color:#fff;background:rgba(76,110,245,.16);}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(76,110,245,.18);
+  border:1px solid var(--line);color:var(--text);border-radius:10px;padding:.45rem .7rem;font-size:1rem;
+}
+@media (max-width:1023px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:rgba(12,18,34,.98);
+    border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .9rem;}
+  .nav-toggle{display:block;}
+}
+
+/* hero */
+.hero{padding:3.2rem 0 2.4rem;position:relative;overflow:hidden;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  border:1px solid rgba(37,208,192,.35);background:rgba(37,208,192,.08);
+  padding:.3rem .8rem;border-radius:999px;text-transform:uppercase;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:1rem 0 .8rem;
+  letter-spacing:.5px;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);font-size:1.02rem;margin:.5rem 0;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px -12px rgba(76,110,245,.95);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(76,110,245,1);}
+.btn-ghost{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.03);}
+.btn-ghost:hover{background:rgba(76,110,245,.16);transform:translateY(-2px);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:20px;border:1px solid var(--line);
+  box-shadow:0 30px 60px -30px rgba(0,0,0,.9);
+}
+.badge-float{
+  position:absolute;bottom:-14px;left:-10px;
+  background:rgba(16,22,40,.94);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;font-size:.85rem;color:var(--muted);
+  box-shadow:0 18px 40px -22px #000;
+}
+.badge-float strong{color:var(--accent);}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .badge-float{position:static;margin-top:1rem;display:inline-block;}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1rem 0 3rem;}
+.stat{
+  background:linear-gradient(160deg,rgba(28,36,64,.9),rgba(16,22,38,.9));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;
+  transition:transform .2s,border-color .2s;
+}
+.stat:hover{transform:translateY(-4px);border-color:rgba(76,110,245,.55);}
+.stat b{display:block;font-size:1.55rem;color:#fff;letter-spacing:.5px;}
+.stat small{color:var(--muted);font-size:.82rem;}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* sections */
+section{padding:2.4rem 0;}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:1rem;margin-bottom:1.5rem;}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0;letter-spacing:.5px;}
+.section-head p{margin:0;color:var(--muted);font-size:.95rem;max-width:60ch;}
+.block-title-desc{color:var(--muted);}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;
+  transition:all .2s;
+}
+.chip:hover{color:#fff;border-color:rgba(76,110,245,.6);}
+.chip.active{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;}
+.search-box{position:relative;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:12px;
+  border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);font-size:.92rem;
+}
+.search-box input::placeholder{color:#7b87a6;}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.05rem;
+}
+.filter-empty{color:var(--muted);font-size:.9rem;padding:1rem 0;display:none;}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;}
+.card{
+  background:linear-gradient(170deg,rgba(28,36,64,.92),rgba(13,18,32,.94));
+  border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(139,92,246,.6);box-shadow:0 26px 50px -30px rgba(76,110,245,.9);}
+.card img{aspect-ratio:16/9;object-fit:cover;}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.08em;color:var(--accent);
+  background:rgba(37,208,192,.12);border:1px solid rgba(37,208,192,.3);
+  padding:.16rem .55rem;border-radius:999px;
+}
+.card h3{margin:0;font-size:1.06rem;line-height:1.45;}
+.card p{margin:0;color:var(--muted);font-size:.9rem;}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.4rem;}
+.pill{
+  border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);
+  border-radius:999px;padding:.32rem .75rem;font-size:.82rem;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.pill:hover{color:#fff;border-color:rgba(76,110,245,.6);}
+.pill.on{color:#fff;background:rgba(229,72,120,.22);border-color:rgba(229,72,120,.55);}
+.pill.liked{color:#fff;background:rgba(76,110,245,.28);border-color:rgba(76,110,245,.65);}
+.pill.pop{animation:pop .32s ease;}
+@keyframes pop{0%{transform:scale(1);}40%{transform:scale(1.16);}100%{transform:scale(1);}}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:rgba(20,26,46,.7);}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{color:#cfd8f2;font-weight:600;background:rgba(76,110,245,.12);}
+tbody tr{transition:background .2s;}
+tbody tr:hover{background:rgba(76,110,245,.10);}
+td .status{color:var(--accent);font-weight:600;}
+td .status.wait{color:#f0b429;}
+
+/* split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);border:1px solid var(--line);}
+.goals{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.goals li{
+  background:rgba(255,255,255,.03);border:1px solid var(--line);
+  border-radius:12px;padding:.7rem .95rem;font-size:.92rem;color:var(--muted);
+}
+.goals li strong{color:var(--text);}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;background:rgba(20,26,46,.6);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;color:var(--text);
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:rgba(76,110,245,.1);}
+.faq-q i{font-style:normal;color:var(--accent);transition:transform .25s;}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--muted);font-size:.92rem;}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;}
+.faq-item.open .faq-a{max-height:520px;}
+
+/* news list */
+.news{display:grid;gap:.9rem;}
+.news-item{
+  display:flex;gap:1rem;align-items:flex-start;
+  background:rgba(20,26,46,.6);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:rgba(37,208,192,.5);transform:translateX(4px);}
+.news-date{color:var(--accent);font-size:.8rem;letter-spacing:.05em;white-space:nowrap;padding-top:.15rem;}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:rgba(16,22,40,.97);border:1px solid rgba(37,208,192,.5);
+  color:var(--text);padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+  box-shadow:0 18px 40px -20px #000;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,rgba(76,110,245,.20),rgba(139,92,246,.14));
+  border:1px solid var(--line);border-radius:20px;padding:2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin-bottom:.5rem;}
+.sub-inner p{color:var(--muted);margin:0;font-size:.95rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;padding:.72rem .95rem;border-radius:12px;border:1px solid var(--line);
+  background:rgba(8,12,22,.7);color:var(--text);font-size:.92rem;
+}
+@media (max-width:860px){.subscribe{grid-template-columns:1fr;}}
+
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:2rem;padding:2.2rem 0 1.4rem;background:rgba(8,12,22,.6);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{margin:0 0 .7rem;font-size:.95rem;color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer li a{color:var(--muted);font-size:.9rem;transition:color .2s;}
+footer li a:hover{color:var(--accent);}
+.footer-about p{color:var(--muted);font-size:.9rem;margin:.5rem 0 0;}
+.copyright{margin-top:1.6rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:rgba(16,22,40,.94);color:var(--text);font-size:1.05rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:all .25s;
+  box-shadow:0 14px 30px -18px #000;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{border-color:var(--accent);color:var(--accent);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,7,14,.72);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  width:min(520px,100%);background:linear-gradient(170deg,#1b2340,#101728);
+  border:1px solid var(--line);border-radius:18px;padding:1.5rem;
+  box-shadow:0 30px 70px -30px #000;
+}
+.modal h3{margin:.2rem 0 .7rem;font-size:1.1rem;}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1.1rem;}
+.modal-close{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:.5rem 1rem;font-size:.88rem;}
+.modal-close:hover{border-color:var(--accent);color:var(--accent);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑光生存进化 首页">
+      <span class="logo-mark" aria-hidden="true">黑</span>
+      <span>黑光生存进化</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#guides">热门攻略</a>
+      <a href="#route">进化路线</a>
+      <a href="#schedule">开服时间表</a>
+      <a href="#news">游戏资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅提醒</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">开放世界 · 生存进化 · 多人协作</span>
+        <h1>黑光生存进化：在裂变荒原上完成你的<em>生存进化</em></h1>
+        <p>《黑光生存进化》是一款以资源采集、生物培养与基因进化为核心的开放世界生存游戏。玩家在持续变异的荒原中搭建据点、驯服异种生物、解锁进化分支，并在不断升级的环境压力中找到属于自己的生存节奏。</p>
+        <p>本页整理黑光生存进化的职业解析、进化路线、开服时间表与玩家实战经验，帮助你少走弯路，快速进入中后期内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看黑光生存进化攻略</a>
+          <a class="btn btn-ghost" href="#schedule">查看近期开服表</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="黑光生存进化玩家在夜色荒原中搭建据点的游戏场景" loading="eager" width="900" height="560">
+        <div class="badge-float">当前版本 <strong>荒原裂变</strong> · 服务器在线峰值 12.8 万</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>4</b><small>可玩进化分支</small></div>
+      <div class="stat"><b>36</b><small>可驯服异种生物</small></div>
+      <div class="stat"><b>128</b><small>据点建造模块</small></div>
+      <div class="stat"><b>12.8万</b><small>同时在线玩家峰值</small></div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黑光生存进化热门攻略</h2>
+        <p>覆盖新手入门、资源周转、据点防御与后期进化，按标签筛选或直接搜索，快速找到你当前最需要的黑光生存进化实战内容。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="攻略标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="新手">新手入门</button>
+          <button class="chip" data-filter="资源">资源采集</button>
+          <button class="chip" data-filter="战斗">战斗防御</button>
+          <button class="chip" data-filter="进化">进化培养</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索攻略</label>
+          <input id="searchInput" type="search" placeholder="搜索攻略，如“据点”“进化”" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="新手" data-keywords="新手 开局 落地 生存">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化新手开局选择降落点的界面截图" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">新手入门</span>
+            <h3>黑光生存进化开局十分钟：落地选址与首批资源</h3>
+            <p>前十分钟决定你后续两小时的节奏。优先靠近淡水与铁矿石带的交界处落地，能显著降低初期往返成本。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">128</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="资源" data-keywords="资源 采集 铜矿 木材 效率">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化资源地图上标注的铜矿与木材带分布" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">资源采集</span>
+            <h3>资源循环表：铜矿、木材与菌素的最高效采集带</h3>
+            <p>按“采集—返回—精炼”三角路线布点，单次出行即可覆盖三类稀缺材料，是中期玩家最常使用的周转方案。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">96</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="进化" data-keywords="进化 分支 基因 培养 异种">
+          <img src="https://images.unsplash.com/photo-1536243298747-ea8874136d64?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化基因进化面板中的四条分支路线示意" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">进化培养</span>
+            <h3>四条进化分支怎么选：韧皮、锐化、共生与潮汐</h3>
+            <p>韧皮偏重生存续航，锐化强化正面输出，共生依靠随从增益，潮汐则围绕环境适应与移动。按团队定位选择更稳妥。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">174</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="战斗" data-keywords="战斗 防御 据点 围攻 陷阱">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化据点外围设置的多层防御陷阱布局" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">战斗防御</span>
+            <h3>据点防御三层结构：外层预警、中层消耗、内层火力</h3>
+            <p>把据点拆成三层来建，外层用低成本探测桩铺范围，中层布置减速与消耗，内层集中高伤害塔位，防守效率提升明显。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">143</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="资源" data-keywords="资源 仓库 扩容 物流 存储">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化仓库分区管理与物流路径规划示意" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">资源采集</span>
+            <h3>仓库扩容与分区管理：别让材料堆成迷宫</h3>
+            <p>按“消耗品 / 建筑件 / 进化素材”三区存储，并在每区前排留出移动线，后期能省下大量翻找和搬运动作。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">61</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="进化" data-keywords="进化 培养 驯服 异种 成长">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化中生代异种生物的驯服成长阶段展示" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">进化培养</span>
+            <h3>异种驯养曲线：从幼体到成体的喂养节奏</h3>
+            <p>幼体阶段重点在稳定喂食与情绪值维持，成体后再投入强化素材更划算，避免早期资源被低效消耗。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">118</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="战斗" data-keywords="战斗 流派 装备 搭配 输出">
+          <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化角色装备面板中的武器与护甲搭配" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">战斗防御</span>
+            <h3>三种主流配装：重甲扛线、轻装游击与共生辅助</h3>
+            <p>重甲依靠减伤与嘲讽稳定拉怪，轻装用机动换取次数，共生辅助则以随从加成和减益为主，团队适配度最高。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">87</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="新手" data-keywords="新手 教程 界面 操作 设置">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="黑光生存进化键位设置与基础操作教学画面" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">新手入门</span>
+            <h3>键位与界面设置：让操作节拍跟上思路</h3>
+            <p>把采集、建造与切换随从绑定到顺手位置，并开启危险提示高亮，能显著减少进出据点时的手忙脚乱。</p>
+            <div class="card-actions">
+              <button class="pill like-btn" type="button" aria-pressed="false">♥ 点赞 <span class="num">73</span></button>
+              <button class="pill fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的黑光生存进化攻略，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="wrap split">
+      <div>
+        <h2>黑光生存进化分阶段进度规划</h2>
+        <p class="block-title-desc">不少玩家在中后期陷入“资源够用但不知道怎么推进”的停滞。把黑光生存进化的进度拆成四个阶段，每一阶段只解决一个问题，节奏会清晰很多。</p>
+        <ul class="goals">
+          <li><strong>开局期（1—2 级进化）：</strong>目标是活下来。完成淡水、食物与基础 shelter 的闭环，尽量不参与远距离探索。</li>
+          <li><strong>扩张期（3—4 级进化）：</strong>目标是稳定产出。把资源线扩展到三条以上，并完成第一次据点外围加固。</li>
+          <li><strong>突破期（5—6 级进化）：</strong>目标是解锁稀有分支。需要提前囤积基因样本与精炼材料，避免卡在素材门槛。</li>
+          <li><strong>成熟期（7 级进化以上）：</strong>目标是团队化。围绕据点分工建立固定小群体，进入多人副本与跨服争夺内容。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=70" alt="黑光生存进化阶段规划图解，展示从开局到成熟期的进度推进" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黑光生存进化开服时间表</h2>
+        <p>以下为近期《黑光生存进化》新区开启安排，开服后建议第一时间完成角色创建，避免热门进度线拥挤。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">服务器</th>
+              <th scope="col">开服日期</th>
+              <th scope="col">类型</th>
+              <th scope="col">推荐人群</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>黑光生存进化·裂谷 S47</td>
+              <td>2026 年 12 月 6 日 10:00</td>
+              <td>PVE 协作</td>
+              <td>新手与休闲团队</td>
+              <td><span class="status wait">预约中</span></td>
+            </tr>
+            <tr>
+              <td>黑光生存进化·潮汐 S48</td>
+              <td>2026 年 12 月 13 日 20:00</td>
+              <td>PVP 对抗</td>
+              <td>竞技向玩家</td>
+              <td><span class="status wait">预约中</span></td>
+            </tr>
+            <tr>
+              <td>黑光生存进化·共生 S45</td>
+              <td>2026 年 11 月 22 日 10:00</td>
+              <td>PVE 协作</td>
+              <td>回坑玩家</td>
+              <td><span class="status">已开服</span></td>
+            </tr>
+            <tr>
+              <td>黑光生存进化·锐化 S44</td>
+              <td>2026 年 11 月 8 日 14:00</td>
+              <td>混合</td>
+              <td>公会入场</td>
+              <td><span class="status">已开服</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黑光生存进化最新资讯</h2>
+        <p>版本调整、活动节奏与玩家反馈，帮助你把握黑光生存进化当前的玩法重心。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <span class="news-date">2026-12-03</span>
+          <div>
+            <h3>“荒原裂变”版本微调：据点上限与稀有生物分布调整</h3>
+            <p>本次调整提升了中型据点的可建面积，同时把稀有异种的刷新区域向外围迁移，前期探索收益更集中，后期争夺也更明显。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-28</span>
+          <div>
+            <h3>进化素材精炼效率优化，中期养成节奏加快</h3>
+            <p>精炼台的处理速度上调后，玩家在一次采集往返中可完成更多素材转化，5 级以上进化路线的等待时间明显缩短。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-19</span>
+          <div>
+            <h3>冬季主题事件预告：极光天气与特殊采集点</h3>
+            <p>事件期间部分区域会出现极光天气，采集速度与环境能见度同步变化，适合提前布置据点并囤积耐寒类材料。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-05</span>
+          <div>
+            <h3>玩家共识：共生分支在团队中的价值被重新认识</h3>
+            <p>随着副本机制变得更依赖配合，共生分支的增益与减益组合开始受到重视，不少团队开始配置固定的辅助位。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黑光生存进化常见问题</h2>
+        <p>关于开局、进化与开服的常见疑问集中在这里，点击问题即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑光生存进化新手第一晚最应该做什么？<i>+</i></button>
+          <div class="faq-a"><p>先把淡水与食物解决，再完成一处小型 shelter。第一晚不建议远距离探索，把体力留给第二天，节奏会顺很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">四条进化分支可以中途更改吗？<i>+</i></button>
+          <div class="faq-a"><p>在中低等级阶段可以重置一次，但需要消耗基因样本。高阶分支需重新积累，因此建议按长期定位提前规划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑光生存进化开服后多久适合入坑？<i>+</i></button>
+          <div class="faq-a"><p>新区开服首周体验最完整，资源竞争与探索密度都处于高点；如果只想稳妥体验，可选择 PVE 协作服并跟随进度线推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">据点被围攻时怎么减少损失？<i>+</i></button>
+          <div class="faq-a"><p>提前做三层防御结构，并把关键素材分散存放，可以避免一次失守就损失全部储备。遭遇预警时优先保住精炼核心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">异种生物驯养值得投入吗？<i>+</i></button>
+          <div class="faq-a"><p>值得。随从在采集、搬运与战斗中都能提供稳定加成，成体阶段的效率提升尤其明显，是中期过渡的关键支撑。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap subscribe">
+      <div class="sub-inner">
+        <h2>订阅黑光生存进化开服与活动提醒</h2>
+        <p>留下常用邮箱，新区开启与限时事件前会收到提醒，不再错过关键时间点。</p>
+      </div>
+      <form class="sub-form" id="subForm">
+        <label for="subEmail" style="position:absolute;left:-9999px;">邮箱</label>
+        <input id="subEmail" type="email" placeholder="请输入你的邮箱" required>
+        <button class="btn btn-primary" type="submit">立即订阅</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>黑光生存进化</h4>
+        <p>黑光生存进化主题站，整理跨服开服信息、进化分支解析与玩家实战心得，致力于让每一次荒原出发都更有准备。</p>
+      </div>
+      <div>
+        <h4>攻略导航</h4>
+        <ul>
+          <li><a href="#guides">新手入门</a></li>
+          <li><a href="#guides">资源采集</a></li>
+          <li><a href="#guides">据点防御</a></li>
+          <li><a href="#route">进化规划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li><a href="#schedule">开服时间表</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">开服提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#guides">筛选攻略</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#faq">玩法说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黑光生存进化 内容专题站 · 页面信息仅供参考</span>
+      <span>关键词：黑光生存进化 · 黑光生存进化攻略 · 黑光生存进化游戏</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已更新。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<1024){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var searchInput=document.getElementById('searchInput');
+  var empty=document.getElementById('filterEmpty');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.textContent+' '+card.getAttribute('data-keywords')).toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=parseInt(num.textContent,10)+(liked?1:-1);
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已收藏该黑光生存进化攻略':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，开服前我们会提醒你');
+    subForm.reset();
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+  }
+  modalClose.addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask) mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') mask.classList.remove('show');
+  });
+
+  document.querySelectorAll('.news-item').forEach(function(item){
+    item.addEventListener('click',function(){
+      var h=item.querySelector('h3').textContent;
+      openModal('黑光生存进化资讯', h + '。更多细节与玩家实测反馈会在后续更新中同步。');
+    });
+  });
+})();
+</script>
+</body>
+</html>
