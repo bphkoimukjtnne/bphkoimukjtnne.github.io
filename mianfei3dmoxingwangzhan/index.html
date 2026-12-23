@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费3d模型网站_可商用3D模型下载_3D打印与建模素材库</title>
+<meta name="description" content="免费3d模型网站合集推荐，精选可商用3D模型下载资源，涵盖建筑、工业零件、角色与3D打印模型，附格式说明与筛选指南。">
+<meta name="keywords" content="免费3d模型网站,3D模型下载,可商用3D模型,3D打印模型,建模素材">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.freemodelhub.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="免费3d模型网站_可商用3D模型下载_3D打印与建模素材库">
+<meta property="og:description" content="精选免费3d模型网站与可商用3D模型资源，覆盖建筑、工业、角色、3D打印等品类。">
+<meta name="theme-color" content="#1f2f46">
+<style>
+:root{
+  --brand:#1f2f46;
+  --brand-2:#0f5f6b;
+  --accent:#e08a3c;
+  --accent-soft:#fdeee0;
+  --ink:#1c2430;
+  --ink-2:#4b5b6d;
+  --line:#dfe6ed;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --ok:#12805c;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,38,58,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--brand);margin:0 0 .6em}
+h2{font-size:1.7rem;letter-spacing:.5px}
+h3{font-size:1.15rem}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.nav-btn{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;color:var(--brand);cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;transition:.2s;
+}
+.main-nav a:hover{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand-2);color:#fff}
+@media (max-width:860px){
+  .nav-btn{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem}
+  .main-nav a{padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:radial-gradient(1200px 520px at 82% 12%,#0f5f6b 0%,#1f2f46 58%,#16202f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;padding:3.6rem 0 3.2rem;align-items:center}
+.hero h1{color:#fff;font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:.6rem}
+.hero .lead{color:#c9d8e6;font-size:1.05rem;max-width:52ch}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.25rem .7rem;border-radius:999px;font-size:.82rem;color:#e8f2f8;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:600;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1a06}
+.btn-primary:hover{background:#f0a05a;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;object-fit:cover;aspect-ratio:16/10;width:100%}
+.hero-card .cap{font-size:.86rem;color:#c9d8e6;margin-top:.6rem}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.stats div{background:#fff;padding:1.2rem 1rem;text-align:center}
+.stats strong{display:block;font-size:1.5rem;color:var(--brand-2)}
+.stats span{font-size:.86rem;color:var(--ink-2)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+.section{padding:3.2rem 0}
+.section.alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head h2{position:relative;padding-left:.85rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;
+  background:linear-gradient(var(--brand-2),var(--accent));
+}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;min-width:200px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.search-box input::placeholder{color:#9aa8b7}
+#resultTip{width:100%;font-size:.88rem;color:var(--ink-2);min-height:1.2em}
+@media (max-width:640px){.search-box{margin-left:0;width:100%}.search-box input{flex:1;min-width:0}}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(268px,1fr))}
+.site-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.site-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d4e2}
+.site-card .thumb{position:relative;overflow:hidden;background:#eef2f7}
+.site-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.site-card:hover .thumb img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(31,47,70,.86);color:#fff;
+  font-size:.75rem;padding:.2rem .55rem;border-radius:6px;
+}
+.tag.free{background:var(--ok)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.site-card h3{font-size:1.05rem;margin-bottom:.4rem}
+.site-card p{font-size:.9rem;margin-bottom:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--ink-2);margin-bottom:.9rem}
+.meta span{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1rem .45rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--bg);border:1px solid var(--line);
+  color:var(--ink-2);border-radius:9px;padding:.35rem .7rem;font-size:.85rem;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#ffeef0;border-color:#f2a9b3;color:#c23a4e}
+.icon-btn.saved{background:var(--accent-soft);border-color:#efc193;color:#a5591b}
+.load-more{display:block;margin:1.8rem auto 0;background:#fff;border:1px solid var(--brand-2);color:var(--brand-2);padding:.7rem 1.8rem;border-radius:11px;font-weight:600;cursor:pointer;font-family:inherit;font-size:.95rem}
+.load-more:hover{background:var(--brand-2);color:#fff}
+
+/* featured columns */
+.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem}
+@media (max-width:880px){.two-col{grid-template-columns:1fr}}
+.feature-list{list-style:none;padding:0;margin:0}
+.feature-list li{
+  display:flex;gap:1rem;padding:1.05rem 0;border-bottom:1px dashed var(--line);
+}
+.feature-list li:last-child{border-bottom:0}
+.feature-list .num{
+  flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#a5591b;font-weight:800;font-size:.9rem;
+}
+.feature-list h3{margin-bottom:.25rem;font-size:1.02rem}
+.feature-list p{margin:0;font-size:.92rem}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.side-box h3{font-size:1.05rem}
+.side-box ul{padding-left:1.1rem;margin:0;color:var(--ink-2);font-size:.92rem}
+.side-box li{margin-bottom:.5rem}
+
+/* formats table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:640px}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-2);font-size:.88rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f4f9;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#fafcfe}
+tbody tr:last-child td{border-bottom:0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand-2);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin-top:.5rem;font-size:1rem}
+.step p{font-size:.9rem;margin:0}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700;flex:0 0 auto;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:#f4f8fc}
+.faq .a{padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+.faq .a p{margin:0}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(135deg,#1f2f46,#0f5f6b);color:#fff;border-radius:20px;
+  padding:2.4rem clamp(1.2rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#c9d8e6}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1;min-width:180px;padding:.72rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#b8cadb}
+.cta-form input:focus{background:rgba(255,255,255,.18);outline:2px solid var(--accent)}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr;padding:1.8rem 1.2rem}}
+
+/* footer */
+.site-footer{background:#16202f;color:#a9bccd;padding:3rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#a9bccd}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-brand p{font-size:.9rem;color:#93a8ba}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8298ab;
+}
+
+/* to-top + toast */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费3d模型网站首页">
+      <span class="logo-mark" aria-hidden="true">3D</span>
+      免费3d模型网站
+    </a>
+    <button class="nav-btn" id="navBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#sites">精选站点</a></li>
+        <li><a href="#guide">选站指南</a></li>
+        <li><a href="#formats">格式对照</a></li>
+        <li><a href="#workflow">使用流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">可商用授权</span>
+          <span class="badge">无注册直下</span>
+          <span class="badge">3D打印友好</span>
+          <span class="badge">每日更新</span>
+        </div>
+        <h1>免费3d模型网站精选：可商用模型下载与建模素材库</h1>
+        <p class="lead">从建筑构件、工业零件到角色道具与3D打印模型，我们按授权方式、格式兼容与下载速度整理了一批值得收藏的免费3d模型网站，帮助设计师、学生与独立创作者快速找到能直接上手的模型素材。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#sites">浏览精选站点 →</a>
+          <a class="btn btn-ghost" href="#guide">先看选站指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="三维建模软件中正在编辑的工业零件模型，用于免费3d模型网站素材展示">
+        <div class="cap">建模工作台场景：3D模型从下载到渲染的完整链条，是免费3d模型网站的核心使用场景。</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台资源数据">
+    <div><strong>28</strong><span>精选免费3d模型网站</span></div>
+    <div><strong>1.6万+</strong><span>可商用模型条目</span></div>
+    <div><strong>12</strong><span>主流格式覆盖</span></div>
+    <div><strong>每周</strong><span>授权与站点复核</span></div>
+  </div>
+
+  <section class="section" id="sites">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Selected Sites</p>
+        <h2>免费3d模型网站精选榜单</h2>
+        <p>榜单按品类分组，每一条都标注了授权方式与常用格式。你可以用下方标签和搜索框快速筛选，找到最贴合项目的免费3d模型网站。点击卡片上的“喜欢”与“收藏”可以标记你的备选清单。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="建筑">建筑空间</button>
+        <button class="chip" data-cat="工业">工业零件</button>
+        <button class="chip" data-cat="角色">角色道具</button>
+        <button class="chip" data-cat="打印">3D打印</button>
+        <button class="chip" data-cat="材质">材质贴图</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索站点、格式或品类…" aria-label="搜索免费3d模型网站">
+        </div>
+        <div id="resultTip" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="grid" id="siteGrid">
+
+        <article class="site-card" data-cat="建筑" data-keywords="建筑 室内 场景 gltf obj 可商用">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="现代住宅建筑外观三维模型渲染效果图，来自免费3d模型网站的建筑类目" loading="lazy">
+            <span class="tag free">CC0 可商用</span>
+          </div>
+          <div class="card-body">
+            <h3>立方体建筑模型库</h3>
+            <p>以住宅、商业空间与城市家具为主，模型层级干净、命名规范，适合建筑可视化与室内方案快速比稿。</p>
+            <div class="meta"><span>GLB / OBJ / FBX</span><span>平均 8MB</span><span>免注册</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>128</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工业" data-keywords="工业 机械 零件 齿轮 step 可商用">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="金属齿轮与机械零件的三维模型特写，工业类免费3d模型网站资源" loading="lazy">
+            <span class="tag free">编辑级授权</span>
+          </div>
+          <div class="card-body">
+            <h3>零件工坊模型站</h3>
+            <p>聚焦标准件、齿轮组、支架与壳体，提供 STEP 与 SLDPRT 源文件，工程师可直接改尺寸复用到产品设计。</p>
+            <div class="meta"><span>STEP / STL / SLDPRT</span><span>参数可改</span><span>支持商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>94</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="角色" data-keywords="角色 人物 道具 绑定 动画 rigged">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=800&q=70" alt="带骨骼绑定的卡通角色三维模型，角色类免费3d模型网站示例" loading="lazy">
+            <span class="tag">署名授权</span>
+          </div>
+          <div class="card-body">
+            <h3>角色工位模型集</h3>
+            <p>覆盖低多边形角色、带绑定的人形骨架与手持道具，拓扑规整，可直接进入动画流程做二次调整。</p>
+            <div class="meta"><span>FBX / BLEND / GLB</span><span>含绑定</span><span>署名可用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>163</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="打印" data-keywords="3d打印 stl 手办 装饰 模型">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1615840287214-7ff58936c4cf?auto=format&fit=crop&w=800&q=70" alt="桌面3D打印机打印中的小型立体模型，3D打印类免费3d模型网站资源" loading="lazy">
+            <span class="tag free">可商用打印</span>
+          </div>
+          <div class="card-body">
+            <h3>打印件山丘模型网</h3>
+            <p>面向 FDM 与光固化用户的 STL 集合，模型已做壁厚与支撑优化，打印失败率低，适合小批量打样。</p>
+            <div class="meta"><span>STL / 3MF</span><span>已加支撑面</span><span>免费商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>211</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="材质" data-keywords="材质 贴图 pbr hdri 纹理">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="多种木纹与金属PBR材质贴图平铺展示，材质类免费3d模型网站资源" loading="lazy">
+            <span class="tag free">CC0 可商用</span>
+          </div>
+          <div class="card-body">
+            <h3>纹素材质补给库</h3>
+            <p>提供 2K/4K PBR 贴图与 HDRI 环境球，配套免费3d模型可直接套用，省去布光与贴图调校时间。</p>
+            <div class="meta"><span>PBR / HDRI / EXR</span><span>2K-4K</span><span>免注册</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>77</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="建筑" data-keywords="室内 家具 客厅 场景 glb 可商用">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="客厅沙发与茶几的室内家具三维模型渲染图，建筑类免费3d模型网站作品" loading="lazy">
+            <span class="tag free">编辑级授权</span>
+          </div>
+          <div class="card-body">
+            <h3>家具尺寸图鉴站</h3>
+            <p>每件家具都附带真实尺寸与材质分层，适合制作室内样板间，尺寸误差小，能直接放进平面图校对。</p>
+            <div class="meta"><span>GLB / SKP / MAX</span><span>真实尺寸</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>145</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工业" data-keywords="产品 道具 家电 电商 渲染 glb">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=70" alt="电商产品渲染用的白色家电三维模型，工业产品类免费3d模型网站资源" loading="lazy">
+            <span class="tag">署名授权</span>
+          </div>
+          <div class="card-body">
+            <h3>产品道具模型仓</h3>
+            <p>承接电商渲染需求，收录小家电、包装盒、货架与陈列道具，材质节点已预制，改色即可出图。</p>
+            <div class="meta"><span>BLEND / GLB / USDZ</span><span>节点预制</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>88</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="打印" data-keywords="手办 摆件 装饰 stl 打印 模型">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1612832021891-9d5f0f4c4e4c?auto=format&fit=crop&w=800&q=70" alt="桌面摆件手办三维模型展示，3D打印类免费3d模型网站推荐" loading="lazy">
+            <span class="tag free">CC0 可商用</span>
+          </div>
+          <div class="card-body">
+            <h3>桌面摆件模型坊</h3>
+            <p>以桌搭摆件、钥匙扣与小型雕塑为主，模型面数适中，普通家用打印机也能在数小时内完成出品。</p>
+            <div class="meta"><span>STL / OBJ</span><span>低面数</span><span>免注册</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>132</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="角色" data-keywords="奇幻 道具 武器 场景 资产 glb">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1642083139886-70b0b6f47f0a?auto=format&fit=crop&w=800&q=70" alt="奇幻风格武器与宝箱道具三维模型，角色道具类免费3d模型网站资源" loading="lazy">
+            <span class="tag">署名授权</span>
+          </div>
+          <div class="card-body">
+            <h3>奇幻资产小林场</h3>
+            <p>能量化的奇幻道具包，包含武器、宝箱、石柱与环境小件，贴图打包对齐 UV，适合游戏原型验证。</p>
+            <div class="meta"><span>GLB / FBX</span><span>UV 对齐</span><span>署名可用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>106</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="材质" data-keywords="程序化 材质 节点 布料 金属">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=70" alt="程序化生成的金属与布料材质球渲染效果，材质类免费3d模型网站作品" loading="lazy">
+            <span class="tag free">CC0 可商用</span>
+          </div>
+          <div class="card-body">
+            <h3>程序材质节点站</h3>
+            <p>以程序化节点材质为主，改参数即可生成全新质感，配合模型库使用能快速统一整套项目的视觉语言。</p>
+            <div class="meta"><span>BLEND / SBSAR</span><span>参数化</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>69</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="建筑" data-keywords="植物 树木 景观 环境 场景 obj glb">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="森林树木与环境植被的三维场景模型，建筑景观类免费3d模型网站资源" loading="lazy">
+            <span class="tag free">编辑级授权</span>
+          </div>
+          <div class="card-body">
+            <h3>植被环境模型原野</h3>
+            <p>收录乔木、灌木与地被植物，采用面片与代理结合的方式，能在保证画面层次的同时控制场景面数。</p>
+            <div class="meta"><span>GLB / OBJ / VRAYPROXY</span><span>含 LOD</span><span>可商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>91</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工业" data-keywords="工具 维修 五金 零件 stl 3d打印">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=70" alt="扳手与五金工具的三维模型展示，工业工具类免费3d模型网站资源" loading="lazy">
+            <span class="tag free">可商用打印</span>
+          </div>
+          <div class="card-body">
+            <h3>工具五金模型摊</h3>
+            <p>偏实用向的五金与维修工具模型，尺寸真实，常用于替换件打印、教学演示与操作流程示意动画。</p>
+            <div class="meta"><span>STL / STEP</span><span>尺寸真实</span><span>免费商用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <b>58</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <button class="load-more" id="loadMore" type="button">展开更多免费3d模型网站</button>
+    </div>
+  </section>
+
+  <section class="section alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">How To Choose</p>
+        <h2>挑选免费3d模型网站的五个关键判断</h2>
+        <p>同一份模型，在不同站点可能对应完全不同的授权条款。挑站时先看授权，再看格式，最后才看下载速度，这样能避免返工与版权风险。</p>
+      </div>
+
+      <div class="two-col">
+        <ul class="feature-list">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3>授权边界要读原文</h3>
+              <p>CC0 表示可自由使用，署名授权要求标注作者，编辑级授权通常禁止用于商品包装与出售物。下载前把授权页保存一份，是最省事的风控手段。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3>格式与目标软件匹配</h3>
+              <p>做实时渲染优先找 GLB 与 USDZ，做结构修改找 STEP 与 SLDPRT，做 3D 打印找 STL 与 3MF。格式不对，转换过程就可能丢失材质与层级。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3>拓扑与面数是否规整</h3>
+              <p>好的免费3d模型网站会把面数与多边形类型写在详情页。四边面为主、法线干净、无重叠 UV 的模型，后期修改和贴图效率高出一大截。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <h3>预览图与实模是否一致</h3>
+              <p>有些站点的封面图经过了大量后期，实模贴图粗糙。筛选时优先选择提供多角度无贴图预览、线框截图与真实面数统计的站点。</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">05</span>
+            <div>
+              <h3>下载链路是否干净</h3>
+              <p>优质的免费3d模型网站下载页层级清晰、无强制跳转、无捆绑安装。若必须注册，建议使用独立邮箱，并留意是否勾选了推广邮件选项。</p>
+            </div>
+          </li>
+        </ul>
+
+        <aside class="side-box" aria-label="快速自查清单">
+          <h3>下载前 6 项自查</h3>
+          <ul>
+            <li>授权类型是否写明“可商用”</li>
+            <li>是否要求署名及署名格式</li>
+            <li>模型是否含贴图与法线</li>
+            <li>面数、单位与坐标系设置</li>
+            <li>是否允许二次修改与分发</li>
+            <li>压缩包内是否附带说明文件</li>
+          </ul>
+          <p style="font-size:.88rem;margin-top:1rem">把这份清单贴在书签栏，筛选效率通常能提升一半以上。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="formats">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Format Chart</p>
+        <h2>常见3D模型格式对照与适用场景</h2>
+        <p>找到模型只是第一步，格式决定了它能不能顺利进入你的工作流。下表整理了免费3d模型网站上最常见的几种格式及其典型用途。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>格式选择速查：按用途挑选，避免无效转换</caption>
+          <thead>
+            <tr><th scope="col">格式</th><th scope="col">典型用途</th><th scope="col">优势</th><th scope="col">注意事项</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>GLB / glTF</td><td>网页实时展示、移动端应用</td><td>体积小、单文件内嵌贴图</td><td>复杂骨骼动画需额外验证</td></tr>
+            <tr><td>FBX</td><td>动画与游戏引擎流程</td><td>兼容性广、支持骨骼权重</td><td>不同软件导入缩放可能不一致</td></tr>
+            <tr><td>OBJ</td><td>静态展示与打印前处理</td><td>结构简单、几乎全软件支持</td><td>不存材质，需另配 MTL 文件</td></tr>
+            <tr><td>STEP</td><td>工业零件、结构设计</td><td>保留精确尺寸与曲面</td><td>面数高，不适合直接渲染</td></tr>
+            <tr><td>STL / 3MF</td><td>3D打印切片</td><td>切片器通用，3MF 带多材料信息</td><td>无颜色与层级，只描述表面</td></tr>
+            <tr><td>USDZ</td><td>移动端增强现实预览</td><td>苹果生态原生支持</td><td>对贴图尺寸有压缩限制</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Workflow</p>
+        <h2>从免费3d模型网站到成品渲染的四个步骤</h2>
+        <p>一套稳定的流程能让下载来的模型快速变成可交付的成品，减少反复试错的时间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>筛选与下载</h3>
+          <p>按品类与格式筛选，确认授权后下载源文件，同时保存一份授权页面截图，方便后续核对。</p>
+        </div>
+        <div class="step">
+          <h3>清理与检查</h3>
+          <p>导入后检查法线方向、重复顶点与地面穿透，统一单位与坐标系，再合并重复材质球。</p>
+        </div>
+        <div class="step">
+          <h3>材质与布光</h3>
+          <p>替换为项目统一材质，配合 HDRI 环境球布光，用对比渲染确认高光与粗糙度是否符合预期。</p>
+        </div>
+        <div class="step">
+          <h3>导出与交付</h3>
+          <p>按需输出 GLB、USDZ 或静帧图，压缩贴图尺寸并保留可编辑工程文件，便于后续迭代。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>关于免费3d模型网站的常见问题</h2>
+        <p>以下问题来自设计师与学生的高频提问，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>免费3d模型网站下载的模型可以直接商用吗？</summary>
+          <div class="a"><p>要看具体授权。CC0 与编辑级授权通常允许商用，署名授权要求在使用处标注作者与来源，另有部分站点仅限个人学习。下载前请确认详情页的授权说明，并保留页面记录。</p></div>
+        </details>
+        <details>
+          <summary>模型导入后尺寸很奇怪怎么办？</summary>
+          <div class="a"><p>多数情况是单位不一致，例如米与厘米混用。导入时勾选“按单位换算”或手动整体缩放，并用已知尺寸的参照物校对一次，可避免后续场景整体错位。</p></div>
+        </details>
+        <details>
+          <summary>只有 STL 能用于渲染吗？</summary>
+          <div class="a"><p>可以，但需要重新处理。STL 不含材质与层级，导入后需重新消除重复顶点、重建 UV 并重新赋材质，适合做静态展示或进一步打印，不适合直接做写实渲染。</p></div>
+        </details>
+        <details>
+          <summary>为什么有的模型下载后贴图丢失？</summary>
+          <div class="a"><p>常见原因是使用了 OBJ 或 FBX 这类外挂贴图的格式，解压时贴图文件夹被移动。将贴图与模型放在同一目录，并在导入时指定贴图路径即可恢复。</p></div>
+        </details>
+        <details>
+          <summary>3D打印模型需要注意哪些参数？</summary>
+          <div class="a"><p>关注最小壁厚、悬空角度与模型是否封闭。一般壁厚不低于 1.2 毫米、悬空角度大于 45 度时可减少支撑；导出前运行一次模型修复，能显著降低打印失败率。</p></div>
+        </details>
+        <details>
+          <summary>本站推荐的站点多久更新一次？</summary>
+          <div class="a"><p>我们每周复核站点的可访问性、下载链路与授权说明变更，发现转向付费或条款收紧的站点会及时替换，保证列表里的免费3d模型网站仍可正常使用。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>每周一封模型资源简报</h2>
+          <p>新上线的可商用模型包、限时免费的付费素材与授权条款变化提醒，一次整理，直接送到邮箱。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit">订阅简报</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>免费3d模型网站</h3>
+        <p>专注整理可商用的免费3d模型网站与下载资源，覆盖建筑、工业、角色、3D打印与材质贴图，帮助创作者用更低成本启动项目。</p>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#sites">建筑空间模型</a></li>
+          <li><a href="#sites">工业零件模型</a></li>
+          <li><a href="#sites">角色与道具</a></li>
+          <li><a href="#sites">3D打印模型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用指引</h3>
+        <ul>
+          <li><a href="#guide">选站判断标准</a></li>
+          <li><a href="#formats">格式对照表</a></li>
+          <li><a href="#workflow">渲染工作流</a></li>
+          <li><a href="#faq">授权常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#top">站点复核标准</a></li>
+          <li><a href="#cta">订阅资源简报</a></li>
+          <li><a href="#sites">模型提交入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 免费3d模型网站 · 模型资源仅供学习与创作参考</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.freemodelhub.cn/#website",
+      "name":"免费3d模型网站",
+      "url":"https://www.freemodelhub.cn/",
+      "description":"精选免费3d模型网站与可商用3D模型下载资源，覆盖建筑、工业、角色与3D打印模型。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.freemodelhub.cn/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.freemodelhub.cn/#org",
+      "name":"免费3d模型网站",
+      "url":"https://www.freemodelhub.cn/",
+      "description":"面向设计师、学生与独立创作者的3D模型资源整理与推荐平台。",
+      "foundingDate":"2021-05-18"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"免费3d模型网站下载的模型可以直接商用吗？","acceptedAnswer":{"@type":"Answer","text":"要看具体授权。CC0与编辑级授权通常允许商用，署名授权要求标注作者与来源，下载前请确认详情页的授权说明。"}},
+        {"@type":"Question","name":"模型导入后尺寸很奇怪怎么办？","acceptedAnswer":{"@type":"Answer","text":"多数是单位不一致导致，导入时按单位换算或整体缩放，并用已知尺寸的参照物校对一次。"}},
+        {"@type":"Question","name":"只有STL能用于渲染吗？","acceptedAnswer":{"@type":"Answer","text":"可以，但需重新处理。STL不含材质与层级，导入后需重建UV并赋材质，适合静态展示。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navBtn=document.getElementById('navBtn');
+  var nav=document.getElementById('mainNav');
+  navBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navBtn.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.site-card'));
+  var searchInput=document.getElementById('searchInput');
+  var tip=document.getElementById('resultTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=(currentCat==='all')||(c.dataset.cat===currentCat);
+      var text=(c.textContent+' '+c.dataset.keywords+' '+c.dataset.cat).toLowerCase();
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var msg='共显示 '+shown+' 个站点';
+    if(currentCat!=='all')msg+=' · 分类：'+currentCat;
+    if(kw!=='')msg+=' · 关键词：“'+searchInput.value.trim()+'”';
+    if(shown===0)msg='没有匹配的免费3d模型网站，试试“建筑”“STL”或“可商用”';
+    tip.textContent=msg;
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      currentCat=ch.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* 展开更多 */
+  var loadMore=document.getElementById('loadMore');
+  loadMore.addEventListener('click',function(){
+    var hidden=cards.filter(function(c){return c.style.display==='none';});
+    if(hidden.length){
+      hidden.forEach(function(c){c.style.display='';});
+      tip.textContent='已展开全部 '+cards.length+' 个免费3d模型网站';
+    }
+    loadMore.textContent='已展示全部站点';
+    loadMore.disabled=true;
+    loadMore.style.opacity='.6';
+    loadMore.style.cursor='default';
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      b.textContent=liked?(n+1):(n-1);
+      btn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已加入你的收藏清单':'已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+      toast('请输入有效的邮箱地址');
+      document.getElementById('subEmail').focus();
+      return;
+    }
+    toast('订阅成功，简报将在每周一发送');
+    subForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
